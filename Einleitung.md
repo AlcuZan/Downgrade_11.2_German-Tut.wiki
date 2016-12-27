@@ -4,7 +4,7 @@ Herzlich Willkommen zur deutschen Übersetzung des [Tutorials von Plailect](http
 * Immer wenn mit dem sysNAND gearbeitet wird besteht die Chance **UNWIEDERBRINGLICH ZU BRICKEN!**
 Auch wenn die Chance dabei sehr gering ist, sollte man
 sich dessen bewusst sein **UND DEM TUTORIAL BIS INS KLEINSTE DETAIL FOLGEN!**. 
-* In diesem Tutorial wird davon ausgegangen, dass ein "frischer" 2DS/(new)3DS mit der Firmwareversion 11.2 verwendet wird, der gedowngradet werden soll. Dieser Guide funktioniert mit jedem 2DS/new(3DS) auf der Version 11.2! Im Folgenden wird nur noch vom 3DS gesprochen, da der 2DS softwaretechnisch dem 3DS genau gleicht.
+* In diesem Tutorial wird davon ausgegangen, dass ein "frischer" 2DS/(new)3DS mit der Firmwareversion 11.2 verwendet wird, der gedowngradet werden soll. Dieser Guide funktioniert mit jedem 2DS/new(3DS) auf der Version 11.2! Im Folgenden wird nur noch vom 3DS gesprochen, da der 2DS softwaretechnisch dem 3DS genau gleicht. Des Weiteren wird ein **zweiter 3DS** benötigt, welcher bereits A9LH besitzt!
 * Es wird ein System-Transfer durchgeführt. Dieser funktioniert nur in folgenden Konstellationen:
  * 3DS -> 3DS
  * 3DS -> New 3DS 
