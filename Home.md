@@ -1,1 +1,2 @@
-
+# Tutorial zum Downgraden eines Nintendo 2DS/ (New) 3DS von Firmware 11.2 auf 9.2
+Herzlich Willkommen zur deutschen Übersetzung des [Tutorials von Plailect](https://3ds.guide/) zum Downgrade eines 3DS/2DS, der sich auf Firmware 11.2 befindet! Dieser Guide beinhaltet sämtliche Schritte die nötig sind um einen (new) 3DS/2DS von Firmware 11.2 auf 9.2 zu downgraden. Anschließend kann dann das [Tutorial von liomajor zur Installation von A9LH](https://github.com/liomajor/Guide-v2/wiki) durchgeführt werden!
