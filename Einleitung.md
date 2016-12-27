@@ -14,7 +14,7 @@ sich dessen bewusst sein **UND DEM TUTORIAL BIS INS KLEINSTE DETAIL FOLGEN!**
 * System-Transfers können nur ein mal alle 7 Tage durchgeführt werden. Solltet ihr also mit einem Start-System mehrere Ziel-Systeme downgraden wollen, müsst ihr immer jeweils eine Woche warten. Natürlich kann man auch ein System, bereits als Ziel-System fungiert hat, später für einen weiteren Downgrade verwenden (dort dann als Start-System)!
 * Sorgt für eine konstante Stromversorgung eures Geräts damit keine Schäden entstehen und keine Daten verloren gehen!
 
- ## Ausschluss:
+## Ausschluss:
 > Der Ersteller von diesem Tutorial ist in keiner Weise für irgendwelche
 Schäden verantwortlich. Die Verwendung erfolgt auf eigenes Risiko! 
  
