@@ -1,5 +1,5 @@
 ## Voraussetzungen
-
+Wir werden zunächst die NFIRM des **Ziel-Systems** auf die Version 10.7 bringen, anschließend folgt der Downgrade auf 9.2. Hierfür wird benötigt:
 * **Zwei** 3DS-Systeme:
  * **Das Ziel-System**: Der "frische", unbehandelte und formatierte 3DS auf der Firmware 11.2, der gedowngradet werden soll
  * **Das Start-System**: Ein zweiter 3DS auf der Firmware 11.2, auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist.
@@ -8,7 +8,7 @@
  * Eine illegale CIA-Version wird **nicht** funktionieren!
 * eine **legale** Version des Spiels **Steel Diver: Sub Wars** aus dem eShop, das im **im SysNAND des Start-Systems** installiert wurde
  * das Spiel ist gratis im eShop erhältlich, eine illegale CIA-Version wird **nicht** funktionieren
-* Folgende Programme und Dateien:
+* Folgende Programme und Dateien zum **Downgrade der NFIRM auf 10.7**:
  * Ein Programm zum Herunterladen von Torrents
  * [Die passende `.zip`-Datei der DSiWare injection je nach Region](https://3ds.guide/dsiware-downgrade-(app-injection-and-second-3ds)) (Unter dem Punkt **The sudokuhax injection .zip corresponding to your region** für EUR Geräte die 2. Datei wählen) 
  * [GodMode9](https://github.com/d0k3/GodMode9/releases/download/v0.9.2/GodMode9-20161226-172816.zip)
@@ -18,5 +18,10 @@
  * [Das HBL Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
  * [Die NFIRM `.zip`](https://3ds.guide/dsiware-downgrade-(app-injection-and-second-3ds)) mit der passenden Version des **Ziel-Systems** (unter **The NFIRM .zip corresponding to the device and version of the target 3DS** unten entweder **New 3DS 11.2.0** falls das **Ziel-System** ein New 3DS ist oder **Old 3DS 11.2.0** falls das **Ziel-System** ein Old 3DS ist auswählen)
  * [steelhax](https://vegaroxas.github.io/files/steelhax-installer.zip)
+* Des Weiteren diese Programme und Dateien zum Downgrade auf 9.2
+ * [sysDowngrader](https://github.com/Plailect/sysDowngrader/releases/download/2.0.2/sysDowngrader_2_0_2.zip)
+ * [nimSM](https://github.com/Plailect/nimSM/releases/download/1.0.0/nimSM_1_0_0.zip)
+ * [Das passende Downgrade Pack](https://3ds.guide/9.2.0-downgrade) (unter **the 9.2.0 downgrade pack .zip file for your device and region** die entsprechende Datei für Gerät und Region wählen)
+
 Habt ihr all diese Dinge besorgt, kann es losgehen! 
 
