@@ -10,6 +10,7 @@ sich dessen bewusst sein **UND DEM TUTORIAL BIS INS KLEINSTE DETAIL FOLGEN!**.
  * 3DS -> New 3DS 
  * New 3DS -> New 3DS
 * Sorgt für eine konstante Stromversorgung eures Geräts damit keine Schäden entstehen und keine Daten verloren gehen!
+
  ## Ausschluss:
 > Der Ersteller von diesem Tutorial ist in keiner Weise für irgendwelche
 Schäden verantwortlich. Die Verwendung erfolgt auf eigenes Risiko! 
