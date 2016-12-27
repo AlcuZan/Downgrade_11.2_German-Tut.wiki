@@ -1,7 +1,22 @@
 ## Voraussetzungen
+
 * **Zwei** 3DS-Systeme:
  * **Das Ziel-System**: Der "frische", unbehandelte und formatierte 3DS auf der Firmware 11.2, der gedowngradet werden soll
- * **Das Start-System**: Ein zweiter 3DS auf der Firmware 11.2, auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist. Alle Schritte müssen im SysNAND durchgeführt werden!
-* Ein kompatibles [DSiWare-Spiel](https://3ds.guide/dsiware-list), das **legal** aus dem eShop erworben wurde und auf dem **Start-System** im SysNAND installiert wurde (Empfehlung: Jagged Alliance, 5€)
- * Eine illegale CIA-Version wird nicht funktionieren!
+ * **Das Start-System**: Ein zweiter 3DS auf der Firmware 11.2, auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist.
+ * **Alle Schritte dieses Tutorials müssen im SysNAND durchgeführt werden, daher muss der SysNAND auf 11.2 geupdatet werden!** Nach liomajor konfiguriert ihr Luma3DS so, dass es in den EmuNAND bootet, ihr müsst euch während **dieses** Guides aber im SysNAND befinden! Beim Ersteller dieses Tutorials hat das Durchführen der Schritte im EmuNAND **NICHT** funktioniert, daher dieser Hinweis! Falls eure NNID auf dem **Start-System** im EmuNAND vorhanden ist, im SysNAND aber nicht, so könnt ihr mittels Decrypt9 euren EmuNAND einfach über euren SysNAND drüber flashen! 
+* Ein kompatibles [DSiWare-Spiel](https://3ds.guide/dsiware-list), das **legal** aus dem eShop erworben wurde und auf dem **Start-System im SysNAND** installiert wurde (Empfehlung: Jagged Alliance, 5€)
+ * Eine illegale CIA-Version wird **nicht** funktionieren!
+* eine **legale** Version des Spiels **Steel Diver: Sub Wars** aus dem eShop, das im **im SysNAND des Start-Systems** installiert wurde
+ * das Spiel ist gratis im eShop erhältlich, eine illegale CIA-Version wird **nicht** funktionieren
+* Folgende Programme und Dateien:
+ * Ein Programm zum Herunterladen von Torrents
+ * [Die passende `.zip`-Datei der DSiWare injection je nach Region](https://3ds.guide/dsiware-downgrade-(app-injection-and-second-3ds)) (Unter dem Punkt **The sudokuhax injection .zip corresponding to your region** für EUR Geräte die 2. Datei wählen) 
+ * [GodMode9](https://github.com/d0k3/GodMode9/releases/download/v0.9.2/GodMode9-20161226-172816.zip)
+ * [3DSident](https://github.com/joel16/3DSident/releases/download/0.7/3DSident.0.7.zip)
+ * [TinyFormat](https://github.com/javimadgit/TinyFormat/releases/download/v1.0.0/TinyFormat_v1.0.0.zip)
+ * [dgTool](https://github.com/Plailect/dgTool/releases/download/v2.0.0/boot.nds)
+ * [Das HBL Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
+ * [Die NFIRM `.zip`](https://3ds.guide/dsiware-downgrade-(app-injection-and-second-3ds)) mit der passenden Version des **Ziel-Systems** (unter **The NFIRM .zip corresponding to the device and version of the target 3DS** unten entweder **New 3DS 11.2.0** falls das **Ziel-System** ein New 3DS ist oder **Old 3DS 11.2.0** falls das **Ziel-System** ein Old 3DS ist auswählen)
+ * [steelhax](https://vegaroxas.github.io/files/steelhax-installer.zip)
+Habt ihr all diese Dinge besorgt, kann es losgehen! 
 
