@@ -1,3 +1,4 @@
 ## Voraussetzungen
-*Ein "frischer", unbehandelter 3DS mit der Firmware 11.2. Dieser wird im Folgenden als **Ziel-3DS** bezeichnet
-*Ein zweiter 3DS, auf dem bereits
+* **Zwei** 3DS-Systeme:
+ * Der "frische", unbehandelte **Ziel-3DS** auf der Firmware 11.2
+ * Ein zweiter 3DS auf der Firmware 11.2, auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist
