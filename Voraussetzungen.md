@@ -19,7 +19,7 @@ Wir werden zunächst die NFIRM des **Ziel-Systems** auf die Version 10.7 bringen
  * [Das HBL Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
  * [Die NFIRM `.zip`](https://3ds.guide/dsiware-downgrade-(app-injection-and-second-3ds)) mit der passenden Version des **Ziel-Systems** (unter **The NFIRM .zip corresponding to the device and version of the target 3DS** unten entweder **New 3DS 11.2.0** falls das **Ziel-System** ein New 3DS ist oder **Old 3DS 11.2.0** falls das **Ziel-System** ein Old 3DS ist auswählen)
  * [steelhax](https://vegaroxas.github.io/files/steelhax-installer.zip)
-* Des Weiteren diese Programme und Dateien zum Downgrade auf 9.2
+* Des Weiteren diese Programme und Dateien zum **Downgrade auf 9.2**:
  * [sysDowngrader](https://github.com/Plailect/sysDowngrader/releases/download/2.0.2/sysDowngrader_2_0_2.zip)
  * [nimSM](https://github.com/Plailect/nimSM/releases/download/1.0.0/nimSM_1_0_0.zip)
  * [Das passende Downgrade Pack](https://3ds.guide/9.2.0-downgrade) (unter **the 9.2.0 downgrade pack .zip file for your device and region** die entsprechende Datei für Gerät und Region wählen) **WER HIER DIE FALSCHE VERSION WÄHLT WIRD !!GARANTIERT!! BRICKEN!
