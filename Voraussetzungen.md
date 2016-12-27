@@ -1,4 +1,3 @@
-## Voraussetzungen
 Wir werden zunächst die NFIRM des **Ziel-Systems** auf die Version 10.7 bringen, anschließend folgt der Downgrade auf 9.2. Hierfür wird benötigt:
 * **Zwei** 3DS-Systeme:
  * **Das Ziel-System**: Der "frische", unbehandelte und formatierte 3DS auf der Firmware 11.2, der gedowngradet werden soll
