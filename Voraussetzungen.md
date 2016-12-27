@@ -3,7 +3,9 @@ Wir werden zunächst die NFIRM des **Ziel-Systems** auf die Version 10.7 bringen
 * **Zwei** 3DS-Systeme:
  * **Das Ziel-System**: Der "frische", unbehandelte und formatierte 3DS auf der Firmware 11.2, der gedowngradet werden soll
  * **Das Start-System**: Ein zweiter 3DS auf der Firmware 11.2, auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist.
- * **Alle Schritte dieses Tutorials müssen im SysNAND durchgeführt werden, daher muss der SysNAND auf 11.2 geupdatet werden!** Nach liomajor konfiguriert ihr Luma3DS so, dass es in den EmuNAND bootet, ihr müsst euch während **dieses** Guides aber im SysNAND befinden! Beim Ersteller dieses Tutorials hat das Durchführen der Schritte im EmuNAND **NICHT** funktioniert, daher dieser Hinweis! Falls eure NNID auf dem **Start-System** im EmuNAND vorhanden ist, im SysNAND aber nicht, so könnt ihr mittels Decrypt9 euren EmuNAND einfach über euren SysNAND drüber flashen! 
+
+> **Alle Schritte dieses Tutorials müssen im SysNAND durchgeführt werden, daher muss der SysNAND auf 11.2 geupdatet werden!** Nach liomajor konfiguriert ihr Luma3DS so, dass es in den EmuNAND bootet, ihr müsst euch während **dieses** Guides aber im SysNAND befinden! Beim Ersteller dieses Tutorials hat das Durchführen der Schritte im EmuNAND **NICHT** funktioniert, daher dieser Hinweis! Falls eure NNID auf dem **Start-System** im EmuNAND vorhanden ist, im SysNAND aber nicht, so könnt ihr mittels Decrypt9 euren EmuNAND einfach über euren SysNAND drüber flashen! 
+
 * Ein kompatibles [DSiWare-Spiel](https://3ds.guide/dsiware-list), das **legal** aus dem eShop erworben wurde und auf dem **Start-System im SysNAND** installiert wurde (Empfehlung: Jagged Alliance, 5€)
  * Eine illegale CIA-Version wird **nicht** funktionieren!
 * eine **legale** Version des Spiels **Steel Diver: Sub Wars** aus dem eShop, das im **im SysNAND des Start-Systems** installiert wurde
