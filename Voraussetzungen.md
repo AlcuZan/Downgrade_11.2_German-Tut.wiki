@@ -17,7 +17,7 @@ Wir werden zunächst die NFIRM des **Ziel-Systems** auf die Version 10.7 bringen
  * [TinyFormat](https://github.com/javimadgit/TinyFormat/releases/download/v1.0.0/TinyFormat_v1.0.0.zip)
  * [dgTool](https://github.com/Plailect/dgTool/releases/download/v2.0.0/boot.nds)
  * [Das HBL Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
- * [Die NFIRM `.zip`](https://3ds.guide/dsiware-downgrade-(app-injection-and-second-3ds)) mit der passenden Version des **Ziel-Systems** (unter **The NFIRM .zip corresponding to the device and version of the target 3DS** unten entweder **New 3DS 11.2.0** falls das **Ziel-System** ein New 3DS ist oder **Old 3DS 11.2.0** falls das **Ziel-System** ein Old 3DS ist auswählen)
+ * [Die NFIRM `.zip`](https://3ds.guide/dsiware-downgrade-(app-injection-and-second-3ds)) mit der **passenden** Version des **Ziel-Systems** (unter **The NFIRM .zip corresponding to the device and version of the target 3DS** unten entweder **New 3DS 11.2.0** falls das **Ziel-System** ein New 3DS ist oder **Old 3DS 11.2.0** falls das **Ziel-System** ein Old 3DS ist auswählen)
  * [steelhax](https://vegaroxas.github.io/files/steelhax-installer.zip)
 * Des Weiteren diese Programme und Dateien zum **Downgrade auf 9.2**:
  * [sysDowngrader](https://github.com/Plailect/sysDowngrader/releases/download/2.0.2/sysDowngrader_2_0_2.zip)
