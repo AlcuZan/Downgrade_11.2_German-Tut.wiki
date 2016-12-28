@@ -1,4 +1,7 @@
 # A. Vorbereitungen
+**Anmerkung**
+> Alle Schritte, bei denen man Dateien auf die SD Card packen soll, kann man auch direkt am Anfang machen. Dadurch muss man nicht ständig die SD Card(s) entnehmen und wieder einlegen. Da dies aber eine 1:1 Übersetzung ist, werden die Schritte so wie im Original Tutorial dargestellt.
+
 1. Entnehmt die SD Card aus dem **Start-System** und steckt sie in euren PC. Auf der SD Card des **Start-Systems** sollte schon ein Ordner namens `files9` vorhanden sein. Falls nicht, erstellt ihn.
 2. Entpackt die GodMode9 `.zip`, kopiert `GodMode9.bin`  in den Ordner `/luma/payloads` auf der SD Card des **Start-Systems** und benennt die Datei um in `up_GodMode9.bin`
 3. Entpackt die DSiWare injection `.zip`(im Fall von EUR `DSiWare_eur_exidiahax_injection.zip`) und kopiert die `.app` Datei (im Fall von EUR `exidia.app`) und den Ordner `savedata` (also den gesamten Inhalt des `.zip` Archivs) in den Hauptordner der SD Card des **Start-Systems**. Dies sind Dateien die das Spiel Legends of Exidia und einen Spielstand enthalten, mit denen später der Exploit durchgeführt wird.
@@ -44,10 +47,36 @@
  * Wenn ihr beim Starten des Spiels einen Blackscreen bekommt und sich der 3DS abschaltet, wart ihr sehr wahrscheinlich im EmuNAND statt im SysNAND oder habt versucht das ganze mit einer gecrackten CIA Datei durchzuführen (wie schon gesagt, das funktioniert **NICHT**!)       
 
 # C. steelhax
-> Nun installieren wir steelhax, ein HBL Exploit mittels dessen wir später auf dem **Ziel-System** auf den HBL zugreifen können
+> Nun installieren wir steelhax, ein HBL Exploit mit dem wir zunächst auf dem **Start-System** und später dann auf dem **Ziel-System** auf den HBL zugreifen können
 
-1.
- 
+1. Steckt die SD Card des **Start-Systems** in euren PC und kopiert den Ordner `steelhax-installer` aus der steelhax `.zip` in den Ordner `/3ds/` auf der SD Card, steckt die SD Card dann zurück in das **Start-System** 
+2. Stellt sicher, dass **Steel Diver: Sub Wars** keine Updates installiert hat!
+ * Geht in die Systemeinstellungen -> Datenverwaltung -> Nintendo 3DS -> Zusatzdaten (oder Zusätzliche Inhalte; Downloadable Content im Englischen)
+ * Falls dort Zusatzdaten zu **Steel Diver: Sub Wars** existieren weil ihr das Spiel versehentlich geupdatet habt, löscht diese
+ * Verlasst anschließend die Systemeinstellungen     
+3. Startet **Steel Diver: Sub Wars**
+ * Updatet das Spiel **NICHT**!
+4. Drückt A zum Fortfahren, dann erstellt oder wählt einen Mii aus
+5. Nach Erstellen oder Auswählen des Mii verlasst ihr das Spiel wieder
+6. Geht in den Homebrew Launcher
+ * da ihr A9LH installiert habt, könnt ihr dies z.B. über die hblauncher_loader.cia machen (einfachster Weg), es funktioniert aber auch jeder andere Entry-Point, der sonst auch auf 11.2 funktioniert
+7. Öffnet den **steelhax-installer**
+8. Drückt A zum Bestätigen, dann A um die Version von **Steel Diver: Sub Wars** zu bestätigen, dann wählt die korrekte Version des **Start-Systems** aus und bestätigt wiederum mit A
+9. Verlasst den **steelhax-installer** mit Start, dann verlasst den Homebrew Launcher mit Start und X
+ * Hier könnte eine Fehlermeldung auftreten, drückt einfach A zum Bestätigen
+10. Startet das Spiel **Steel Diver: Sub Wars** um zu testen ob der Exploit funktioniert
+ * Updatet das Spiel **NICHT**!
+ * **Der Exploit funktioniert, wenn durch Starten des Spiels der HBL geöffnet wird!**
+ * Falls der HBL nicht startet und ihr eine Fehlermeldung über korrupte Speicherdaten bekommt, **drückt nicht OK zum Löschen, verlasst das Spiel einfach über den Home Knopf und führt Schritt 6-10 erneut durch! Dies kann u.U. viele Versuche benötigen!**
+ * Wenn ihr doch aus Versehen auf OK drückt, müsst ihr den Mii im Spiel neu erstellen/auswählen und dann die Schritte 6-10 erneut ausführen
+    Once you are in the homebrew launcher successfully, launch steelhax installer
+    Press (A) to continue
+    Press (A) to confirm Steel Diver: Sub Wars’s version
+    This time, change the version to match the target 3DS’s system version
+        Even though you will be downgrading its NFIRM, you should still select the system version it is on now
+    Copy the contents of the starter.zip to the root of the target 3DS’s SD card, then put the SD card back into the target 3DS
+
+
 # D. System Transfer
 
 # E. (Optional) Wiederherstellen des **Start-Systems** 
