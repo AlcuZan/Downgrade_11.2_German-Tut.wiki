@@ -116,7 +116,7 @@ Möchtet ihr den SysNAND des **Start-Systems** nach dem Transfer weiterverwenden
 
 # G. Flashen der NFIRM des **Ziel-Systems** 
 **Downgradet NIEMALS dgTool ein Gerät auf dem bereits A9LH installiert ist, sonst werdet ihr GARANTIERT BRICKEN!**
-> Nun folgt der eigentliche Downgrade auf 10.7. Beachtet, dass hier die NFIRM gedowngradet wird, nicht die Firmware selbst - daher wird nach dem Downgrade in den Systemeinstellungen immer noch 11.2 zu sehen sein, nicht wundern!
+> Nun folgt der eigentliche Downgrade. Beachtet, dass hier die NFIRM gedowngradet wird, nicht die Firmware selbst - **daher wird nach dem Downgrade in den Systemeinstellungen immer noch 11.2 zu sehen sein, nicht wundern!**
 
 1. Startet dgTool, indem ihr das DSiWare Spiel (z.B. Jagged Alliance) startet und den Speicherstand ausführt
 2. Wählt diesmal "Downgrade FIRM to 10.4" und bestätigt
