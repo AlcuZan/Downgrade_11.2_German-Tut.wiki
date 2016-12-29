@@ -91,6 +91,7 @@
 5. Folgt [diesem](http://www.nintendo.de/Hilfe/New-Nintendo-3DS-New-Nintendo-3DS-XL/Datenubertragung-zwischen-Systemen/Schrittweise-Anleitung-fur-den-Datentransfer-zwischen-Systemen/Schrittweise-Anleitung-fur-den-Datentransfer-zwischen-Systemen-956502.html) Link um den System-Transfer durchzuführen. Beachtet dabei die Punkte aus Schritt 4!
 
 # E. (Optional) Wiederherstellen des **Start-Systems** 
+
 Möchtet ihr den SysNAND des **Start-Systems** nach dem Transfer weiterverwenden - der EmuNAND, sofern vorhanden, blieb während dieses Tutorials komplett unberührt! - tut Folgendes:
 1. Schließt die Einrichtung des Geräts ab
 2. Tut eins der folgenden Dinge:
@@ -102,6 +103,7 @@ Möchtet ihr den SysNAND des **Start-Systems** nach dem Transfer weiterverwenden
 
 # F. Backup der NFIRM des **Ziel-Systems**
 > Für den Rest des Tutorials benötigen wir das **Start-System** nicht mehr! Alle restlichen Schritte werden auf dem **Ziel-System** durchgeführt
+
 1. Verbindet die SD Card mit dem PC und kopiert die dgTool `boot.nds` in das Hauptverzeichnis der SD Card
 2. Erstellt den Ordner `dgTool` auf der SD Card, falls es ihn noch nicht gibt
 3. Entpackt die `NFIRM.zip` und kopiert ihren Inhalt in den Ordner `dgTool` auf der SD Card
