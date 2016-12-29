@@ -2,16 +2,18 @@
 **Anmerkung**
 > Alle Schritte, bei denen man Dateien auf die SD Card packen soll, kann man auch direkt am Anfang machen. Dadurch muss man nicht ständig die SD Card(s) entnehmen und wieder einlegen. Da dies aber eine 1:1 Übersetzung ist, werden die Schritte so wie im Original Tutorial dargestellt.
 
-1. Entnehmt die SD Card aus dem **Start-System** und steckt sie in euren PC. Auf der SD Card des **Start-Systems** sollte schon ein Ordner namens `files9` vorhanden sein. Falls nicht, erstellt ihn.
-2. Entpackt die GodMode9 `.zip`, kopiert `GodMode9.bin`  in den Ordner `/luma/payloads` auf der SD Card des **Start-Systems** und benennt die Datei um in `up_GodMode9.bin`
-3. Entpackt die DSiWare injection `.zip`(im Fall von EUR `DSiWare_eur_exidiahax_injection.zip`) und kopiert die `.app` Datei (im Fall von EUR `exidia.app`) und den Ordner `savedata` (also den gesamten Inhalt des `.zip` Archivs) in den Hauptordner der SD Card des **Start-Systems**. Dies sind Dateien die das Spiel Legends of Exidia und einen Spielstand enthalten, mit denen später der Exploit durchgeführt wird.
+1. Entnehmt die SD Card aus dem **Ziel-System**, entpackt `starter.zip` und kopiert den gesamten Inhalt in den Hauptordner der SD Card des **Ziel-Systems**, dann steckt die SD Card zurück in das **Ziel-System**
+2. Entnehmt die SD Card aus dem **Start-System** und steckt sie in euren PC. Auf der SD Card des **Start-Systems** sollte schon ein Ordner namens `files9` vorhanden sein. Falls nicht, erstellt ihn.
+3. Entpackt die GodMode9 `.zip`, kopiert `GodMode9.bin`  in den Ordner `/luma/payloads` auf der SD Card des **Start-Systems** und benennt die Datei um in `up_GodMode9.bin`
+4. Entpackt die DSiWare injection `.zip`(im Fall von EUR `DSiWare_eur_exidiahax_injection.zip`) und kopiert die `.app` Datei (im Fall von EUR `exidia.app`) und den Ordner `savedata` (also den gesamten Inhalt des `.zip` Archivs) in den Hauptordner der SD Card des **Start-Systems**. Dies sind Dateien die das Spiel Legends of Exidia und einen Spielstand enthalten, mit denen später der Exploit durchgeführt wird.
 
-**Die Schritte 4-7 sind optional, falls ihr noch kein Backup eures aktuellen SysNANDs vom Start-System habt. Habt ihr eins, macht mit Schritt 8 weiter. Bedenkt, dass beim System-Transfer alles aus dem SysNAND gelöscht wird. Falls ihr also keinen EmuNAND auf eurem Start-System benutzt, macht unbedingt ein Backup um eure Spiele und Spielstände nicht zu verlieren!**
 
-4. Entnehmt die SD Card aus dem PC und steckt sie wieder in das **Start-System**
-5. Haltet beim Starten die `Start` Taste gedrückt um Decrypt9 zu starten. Dann geht in die SysNAND Options, dann SysNAND Backup/Restore, dann NAND backup (min size) um das Backup zu erstellen
-6. Wartet bis es fertig ist und drückt dann `Select` im Hauptmenü um die SD Card zu unmounten, dann steckt die SD Card in euren Computer
-7. Kopiert `NANDmin.bin` and `NANDmin.bin.sha` vom Ordner `/files9/` auf der SD Card an einen sicheren Ort
+**Die Schritte 5-8 sind optional, falls ihr noch kein Backup eures aktuellen SysNANDs vom Start-System habt. Habt ihr eins, macht mit Schritt 8 weiter. Bedenkt, dass beim System-Transfer alles aus dem SysNAND gelöscht wird. Falls ihr also keinen EmuNAND auf eurem Start-System benutzt, macht unbedingt ein Backup um eure Spiele und Spielstände nicht zu verlieren!**
+
+5. Entnehmt die SD Card aus dem PC und steckt sie wieder in das **Start-System**
+6. Haltet beim Starten die `Start` Taste gedrückt um Decrypt9 zu starten. Dann geht in die SysNAND Options, dann SysNAND Backup/Restore, dann NAND backup (min size) um das Backup zu erstellen
+7. Wartet bis es fertig ist und drückt dann `Select` im Hauptmenü um die SD Card zu unmounten, dann steckt die SD Card in euren Computer
+8. Kopiert `NANDmin.bin` and `NANDmin.bin.sha` vom Ordner `/files9/` auf der SD Card an einen sicheren Ort
  * Am besten Backups an mehreren Orte kopieren
  * Dieses Backup kann euch retten wenn irgendetwas schief geht 
  * Euer Backup sollte der jeweiligen Größe auf [dieser](https://3ds.guide/nand-size) Seite entsprechen; wenn es größer ist ist das okay, wenn es kleiner ist solltet ihr es löschen und ein neues machen!
@@ -38,10 +40,10 @@
 10. Kehrt ins Hauptmenü zurück und geht in den Ordner `FAT Image`
 11. Der Ordner sollte leer sein - ansonsten löscht alles mit der X Taste - drückt dann Y um eine Kopie des Inhalts von `savedata` in den Ordner `FAT IMAGE` zu kopieren, wählt dabei "Copy path(s)"
 12. Drückt A um `FAT IMAGE` beschreiben zu können, dann gebt die angegebene Tastenkombination ein um zu bestätigen
-13. Drückt die Start Taste um das Gerät neuzustarten
+13. Drückt die `Start` Taste um das Gerät neuzustarten
 14. Startet euer DSiWare Spiel (z.B. Jagged Alliance)
  * Hier sollte nun das Spiel Legends of Exidia starten
- * Bestätigt den Anfang mit Start und drückt auf Weiter um dann den ersten Spielstand zu starten
+ * Bestätigt den Anfang mit `Start` und drückt auf Weiter um dann den ersten Spielstand zu starten
  * Wenn ein Fehler angezeigt wird der mit `boot.nds` zu tun hat oder ihr einen Whitescreen bekommt, **dann war der Exploit erfolgreich und ihr könnt bei steelhax weitermachen**
  * Wenn ein Fehler über korrupte Speicherstände angezeigt wird, stellt sicher dass ihr in Schritt 9 **den Inhalt** des `savedata` Ordner kopiert habt, und nicht den Ordner `savedata` selbst
  * Wenn ihr beim Starten des Spiels einen Blackscreen bekommt und sich der 3DS abschaltet, wart ihr sehr wahrscheinlich im EmuNAND statt im SysNAND oder habt versucht das ganze mit einer gecrackten CIA Datei durchzuführen (wie schon gesagt, das funktioniert **NICHT**!)       
@@ -61,24 +63,40 @@
 6. Geht in den Homebrew Launcher
  * da ihr A9LH installiert habt, könnt ihr dies z.B. über die hblauncher_loader.cia machen (einfachster Weg), es funktioniert aber auch jeder andere Entry-Point, der sonst auch auf 11.2 funktioniert
 7. Öffnet den **steelhax-installer**
-8. Drückt A zum Bestätigen, dann A um die Version von **Steel Diver: Sub Wars** zu bestätigen, dann wählt die korrekte Version des **Start-Systems** aus und bestätigt wiederum mit A
-9. Verlasst den **steelhax-installer** mit Start, dann verlasst den Homebrew Launcher mit Start und X
+8. Drückt A zum Bestätigen, dann A um die Version von **Steel Diver: Sub Wars** zu bestätigen, dann wählt die korrekte Version des **Start-Systems** aus (achtet auf **old** und **new** in der Systemversion!) und bestätigt wiederum mit A
+9. Verlasst den **steelhax-installer** mit `Start`, dann verlasst den Homebrew Launcher mit `Start` und X
  * Hier könnte eine Fehlermeldung auftreten, drückt einfach A zum Bestätigen
 10. Startet das Spiel **Steel Diver: Sub Wars** um zu testen ob der Exploit funktioniert
  * Updatet das Spiel **NICHT**!
  * **Der Exploit funktioniert, wenn durch Starten des Spiels der HBL geöffnet wird!**
  * Falls der HBL nicht startet und ihr eine Fehlermeldung über korrupte Speicherdaten bekommt, **drückt nicht OK zum Löschen, verlasst das Spiel einfach über den Home Knopf und führt Schritt 6-10 erneut durch! Dies kann u.U. viele Versuche benötigen!**
  * Wenn ihr doch aus Versehen auf OK drückt, müsst ihr den Mii im Spiel neu erstellen/auswählen und dann die Schritte 6-10 erneut ausführen
-    Once you are in the homebrew launcher successfully, launch steelhax installer
-    Press (A) to continue
-    Press (A) to confirm Steel Diver: Sub Wars’s version
-    This time, change the version to match the target 3DS’s system version
-        Even though you will be downgrading its NFIRM, you should still select the system version it is on now
-    Copy the contents of the starter.zip to the root of the target 3DS’s SD card, then put the SD card back into the target 3DS
-
+11. Sobald ihr über **Steel Diver: Sub Wars** in den HBL gelangt seid, startet erneut den `steelhax-installer`
+12. Drückt A zum Bestätigen, dann A um die Version von **Steel Diver: Sub Wars** zu bestätigen, **wählt diesmal die korrekte Version des **Ziel-Systems** aus und bestätigt wiederum mit A (achtet auch hier wieder auf **old** und **new** in der Systemversion!)
+13. Schaltet das **Start-System** aus 
 
 # D. System Transfer
+1. Stellt erneut sicher, dass ihr für alle Daten beider SD Cards Backups erstellt habt
+2. Wenn beide SD Cards in den jeweiligen 3DS sind kann der System Transfer beginnen
+3. Falls das **Ziel-System** eine Nintendo Network ID hat, muss diese entfernt werden indem das System formatiert wird
+ * Geht dazu in die Systemeinstellungen -> Allgemeine Einstellungen -> Formatieren 
+ * Wenn keine NNID auf dem Gerät vorhanden ist könnt ihr weitermachen. Falls ihr euch nicht sicher seid ob auf dem Gerät eine NNID vorhanden ist, formatiert es einfach
+4. Lest euch folgendes genau durch, diese Dinge müssen beim System Transfer beachtet werden:
+ * Quellsystem = **Start-System** auf dem A9LH installiert ist
+ * Zielsystem = **Ziel-System** das gedowngradet werden soll
+ * **Wenn gefragt wird ob DSiWare Titel verschoben werden sollen, bestätigt dies!**
+ * Wenn gefragt wird ob die SD Card des **Start-Systems** gelöscht werden soll, verneint dies wenn möglich
+ * Sorgt für eine konstante Stromversorgung beider Geräte während des Transfers
+ * 
+    Move DSiWare titles if prompted!
+    Do NOT delete the source system’s SD card contents if prompted
+    Make sure neither device’s battery dies during the transfer
+    2DS/Old 3DS (source) to New 3DS (target) only - if asked which method you wish to use to transfer the SD card data:
+    Do NOT choose the “Low-Capacity microSD Card Transfer” or minimal option (option 2), it will only transfer tickets and likely will not transfer the DSiWare save.
+    Fast Method: If you have the ability to move the data from the SD card (source) to the microSD card (target), when prompted use the “PC-Based Transfer” option (option 3).
+    Slowest Method: If you don’t have the ability to move the data on a PC use the full “Wireless Transfer” option (option 1).
 
+5. Folgt [diesem](http://www.nintendo.de/Hilfe/New-Nintendo-3DS-New-Nintendo-3DS-XL/Datenubertragung-zwischen-Systemen/Schrittweise-Anleitung-fur-den-Datentransfer-zwischen-Systemen/Schrittweise-Anleitung-fur-den-Datentransfer-zwischen-Systemen-956502.html) Link um den System-Transfer durchzuführen. Beachtet dabei die Punkte aus Schritt 4!
 # E. (Optional) Wiederherstellen des **Start-Systems** 
 
 # F. Backup der NFIRM des **Ziel-Systems**
