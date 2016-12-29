@@ -87,19 +87,30 @@
  * **Wenn gefragt wird ob DSiWare Titel verschoben werden sollen, bestätigt dies!**
  * Wenn gefragt wird ob die SD Card des **Start-Systems** gelöscht werden soll, verneint dies wenn möglich
  * Sorgt für eine konstante Stromversorgung beider Geräte während des Transfers
- * 
-    Move DSiWare titles if prompted!
-    Do NOT delete the source system’s SD card contents if prompted
-    Make sure neither device’s battery dies during the transfer
-    2DS/Old 3DS (source) to New 3DS (target) only - if asked which method you wish to use to transfer the SD card data:
-    Do NOT choose the “Low-Capacity microSD Card Transfer” or minimal option (option 2), it will only transfer tickets and likely will not transfer the DSiWare save.
-    Fast Method: If you have the ability to move the data from the SD card (source) to the microSD card (target), when prompted use the “PC-Based Transfer” option (option 3).
-    Slowest Method: If you don’t have the ability to move the data on a PC use the full “Wireless Transfer” option (option 1).
-
+ * **Nur wichtig für Transfers zwischen old 3DS/2DS und New 3DS**: Wenn ihr beim Transfer gefragt werdet mit welcher Option ihr den Transfer durchführen wollt, wählt **NICHT** die Option 2, da dann der Speicherstand der DSiWare nicht mit übertragen wird! Wählt die Option 3 wenn ihr mit einem PC arbeiten wollt (geht schneller und wird empfohlen - ihr solltet sowieso eine Möglichkeit haben eure (micro) SD Card(s) mit dem PC zu verbinden, sonst könntet ihr dieses Tutorial gar nicht durchführen, richtig?), ansonsten wählt die Option 1
 5. Folgt [diesem](http://www.nintendo.de/Hilfe/New-Nintendo-3DS-New-Nintendo-3DS-XL/Datenubertragung-zwischen-Systemen/Schrittweise-Anleitung-fur-den-Datentransfer-zwischen-Systemen/Schrittweise-Anleitung-fur-den-Datentransfer-zwischen-Systemen-956502.html) Link um den System-Transfer durchzuführen. Beachtet dabei die Punkte aus Schritt 4!
+
 # E. (Optional) Wiederherstellen des **Start-Systems** 
+Möchtet ihr den SysNAND des **Start-Systems** nach dem Transfer weiterverwenden - der EmuNAND, sofern vorhanden, blieb während dieses Tutorials komplett unberührt! - tut Folgendes:
+1. Schließt die Einrichtung des Geräts ab
+2. Tut eins der folgenden Dinge:
+ * Wartet 7 Tage, dann führt den System Transfer erneut durch, diesmal in die andere Richtung (bedenkt dass ihr keinen System Transfer in die Richtung New 3DS -> Old 3DS/2DS durchführen könnt!)
+ * Wendet euch an den Nintendo Support und sagt, dass ihr keinen Zugriff mehr auf das Gerät habt auf dem eure NNID gespeichert ist und sagt ihnen ihr würdet diese gerne vom Gerät löschen lassen. Danach könnt ihr die NNID dann wieder ganz normal auf dem **Start-System** registrieren
+ * Optional: Ihr könnt die NNID auch einfach ganz vom **Start-System** entfernen, wenn sie auf dem **Ziel-System** verbleiben soll 
+3. Startet das Gerät neu und haltet `Start` gedrückt um Decrypt9 zu starten
+4. Stellt euer NAND Backup über SysNAND Backup/Restore wieder her
 
 # F. Backup der NFIRM des **Ziel-Systems**
+> Für den Rest des Tutorials benötigen wir das **Start-System** nicht mehr! Alle restlichen Schritte werden auf dem **Ziel-System** durchgeführt
+1. Verbindet die SD Card mit dem PC und kopiert die dgTool `boot.nds` in das Hauptverzeichnis der SD Card
+2. Erstellt den Ordner `dgTool` auf der SD Card, falls es ihn noch nicht gibt
+3. Entpackt die `NFIRM.zip` und kopiert ihren Inhalt in den Ordner `dgTool` auf der SD Card
+4. Entfernt die SD Card aus dem PC und steckt sie wieder in den 3DS, danach schaltet das Gerät ein
+5. Startet dgTool, indem ihr das DSiWare Spiel (z.B. Jagged Alliance) startet und führt den Speicherstand aus (alles wie in Schritt 14 von B.!)
+6. In dgTool wählt ihr "Dump f0f1" aus um die NFIRM des Geräts zu dumpen
+ * das kann recht lange dauern, 30 Minuten und mehr! Fasst während des Vorgangs nicht an und lasst das Gerät einfach arbeiten!
+7. Verlasst dgTool (möglicherweise müsst ihr `Power` gedrückt halten um das Gerät abzuschalten
+8. Verbindet die SD Card mit dem Computer und speichert das eben erstellte Backup an einem sicheren Ort (es sollte im Ordner dgTool zu finden sein), danach legt die SD Card wieder in den 3DS ein
 
 # G. Flashen der NFIRM des **Ziel-Systems** 
 
