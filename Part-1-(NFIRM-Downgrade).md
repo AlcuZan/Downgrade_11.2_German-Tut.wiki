@@ -115,5 +115,19 @@ Möchtet ihr den SysNAND des **Start-Systems** nach dem Transfer weiterverwenden
 8. Verbindet die SD Card mit dem Computer und speichert das eben erstellte Backup an einem sicheren Ort (es sollte im Ordner dgTool zu finden sein), danach legt die SD Card wieder in den 3DS ein
 
 # G. Flashen der NFIRM des **Ziel-Systems** 
+**Downgradet NIEMALS dgTool ein Gerät auf dem bereits A9LH installiert ist, sonst werdet ihr **GARANTIERT BRICKEN!**
+> Nun folgt der eigentliche Downgrade auf 10.7. Beachtet, dass hier die NFIRM gedowngradet wird, nicht die Firmware selbst - daher wird nach dem Downgrade in den Systemeinstellungen immer noch 11.2 zu sehen sein, nicht wundern!
+
+1. Startet dgTool, indem ihr das DSiWare Spiel (z.B. Jagged Alliance) startet und den Speicherstand ausführt
+2. Wählt diesmal "Downgrade FIRM to 10.4" und bestätigt
+3. Verlasst dgTool (möglicherweise müsst ihr `Power` gedrückt halten um das Gerät abzuschalten
+4. Startet das Gerät neu
+    Launch your DSiWare game on the target 3DS
+    Launch dgTool by starting your DSiWare game
+    Select “Downgrade FIRM to 10.4” and confirm to flash the 10.4.0 NFIRM bin to the target 3DS
+    Exit dgTool
+        You may have to force power off by holding the power button
+    Reboot
+
 
 # H. Exploit Bestätigung
