@@ -115,19 +115,20 @@ Möchtet ihr den SysNAND des **Start-Systems** nach dem Transfer weiterverwenden
 8. Verbindet die SD Card mit dem Computer und speichert das eben erstellte Backup an einem sicheren Ort (es sollte im Ordner dgTool zu finden sein), danach legt die SD Card wieder in den 3DS ein
 
 # G. Flashen der NFIRM des **Ziel-Systems** 
-**Downgradet NIEMALS dgTool ein Gerät auf dem bereits A9LH installiert ist, sonst werdet ihr **GARANTIERT BRICKEN!**
+**Downgradet NIEMALS dgTool ein Gerät auf dem bereits A9LH installiert ist, sonst werdet ihr GARANTIERT BRICKEN!**
 > Nun folgt der eigentliche Downgrade auf 10.7. Beachtet, dass hier die NFIRM gedowngradet wird, nicht die Firmware selbst - daher wird nach dem Downgrade in den Systemeinstellungen immer noch 11.2 zu sehen sein, nicht wundern!
 
 1. Startet dgTool, indem ihr das DSiWare Spiel (z.B. Jagged Alliance) startet und den Speicherstand ausführt
 2. Wählt diesmal "Downgrade FIRM to 10.4" und bestätigt
 3. Verlasst dgTool (möglicherweise müsst ihr `Power` gedrückt halten um das Gerät abzuschalten
 4. Startet das Gerät neu
-    Launch your DSiWare game on the target 3DS
-    Launch dgTool by starting your DSiWare game
-    Select “Downgrade FIRM to 10.4” and confirm to flash the 10.4.0 NFIRM bin to the target 3DS
-    Exit dgTool
-        You may have to force power off by holding the power button
-    Reboot
-
 
 # H. Exploit Bestätigung
+1. Verbindet die SD Card mit eurem PC und kopiert den Inhalt der 3DSident `.zip` in den 3ds Ordner auf der SD Card
+2. Legt die SD Card wieder in den 3DS ein und begebt euch in den HBL (z.B. über **Steel Diver: Sub Wars**, es geht auch jeder andere Entry Point)
+3. Im HBL startet 3DSident und überprüft ob Folgendes dort steht:
+ * Kernel Version: 2.50-11
+ * FIRM Version: 2.50-11
+ * **Falls eins oder beides nicht stimmt solltet ihr von vorn beginnen!**
+
+Nun könnt ihr zum nächsten Schritt übergehen - dem Downgrade auf Version 9.2. 
