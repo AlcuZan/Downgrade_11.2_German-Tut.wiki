@@ -3,7 +3,7 @@ Wir werden zunächst die NFIRM des **Ziel-Systems** auf die Version 10.7 bringen
  * **Das Ziel-System**: Der "frische", unbehandelte und formatierte 3DS auf der Firmware 11.2, der gedowngradet werden soll
  * **Das Start-System**: Ein zweiter 3DS auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist und dessen **SysNAND** auf Version 11.2 ist (optimale Voraussetzung, Anmerkung folgt)
 
-> Anmerkung**: Laut Plailect soll das ganze auch mit einem 3DS der CFW, aber kein A9LH hat funktionieren, wenn man dort die Schritte im EmuNAND durchführt. Dies hat beim Ersteller dieses Tutorials **NICHT** funktioniert, aber ihr könnt das natürlich gerne ausprobieren!
+> **Anmerkung**: Laut Plailect soll das ganze auch mit einem 3DS der CFW, aber kein A9LH hat funktionieren, wenn man dort die Schritte im EmuNAND durchführt. Dies hat beim Ersteller dieses Tutorials **NICHT** funktioniert, aber ihr könnt das natürlich gerne ausprobieren!
 
  * **Beide** Geräte müssen über eine funktionierende Internet-Verbindung verfügen!
 
