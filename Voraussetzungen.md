@@ -1,7 +1,8 @@
 Wir werden zunächst die NFIRM des **Ziel-Systems** auf die Version 10.7 bringen, anschließend folgt der Downgrade auf 9.2. Hierfür wird benötigt:
 * **Zwei** 3DS-Systeme:
  * **Das Ziel-System**: Der "frische", unbehandelte und formatierte 3DS auf der Firmware 11.2, der gedowngradet werden soll
- * **Das Start-System**: Ein zweiter 3DS auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist und dessen **SysNAND** auf Version 11.2 ist
+ * **Das Start-System**: Ein zweiter 3DS auf dem bereits A9LH nach dem Tutorial von liomajor installiert ist und dessen **SysNAND** auf Version 11.2 ist (optimale Voraussetzung, Anmerkung folgt)
+ * **Anmerkung**: Laut Plailect soll das ganze auch mit einem 3DS der CFW, aber kein A9LH hat funktionieren, wenn man dort die Schritte im EmuNAND durchführt. Dies hat beim Ersteller dieses Tutorials **NICHT** funktioniert, aber ihr könnt das natürlich gerne ausprobieren!
  * **Beide** Geräte müssen über eine funktionierende Internet-Verbindung verfügen!
 
 > **Alle Schritte dieses Tutorials müssen im SysNAND durchgeführt werden, daher muss der SysNAND des Start-Systems auf 11.2 geupdatet werden! Das Ziel-System muss ebenfalls auf 11.2 sein!** Nach liomajor konfiguriert ihr Luma3DS so, dass es in den EmuNAND bootet, ihr müsst euch während **dieses** Guides aber im SysNAND befinden! Beim Ersteller dieses Tutorials hat das Durchführen der Schritte im EmuNAND **NICHT** funktioniert, daher dieser Hinweis! Falls eure NNID auf dem **Start-System** im EmuNAND vorhanden ist, im SysNAND aber nicht, so könnt ihr mittels Decrypt9 euren EmuNAND einfach über euren SysNAND drüber flashen! 
